@@ -1,0 +1,253 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+
+/* BODY */
+
+body{
+font-family:'Poppins', sans-serif;
+background:#F5FAFF;
+color:#333;
+}
+
+
+/* HEADER */
+
+header{
+background:#3A86FF;
+color:white;
+text-align:center;
+padding:40px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1{
+font-size:40px;
+}
+
+header p{
+font-size:18px;
+margin-top:10px;
+}
+
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:center;
+gap:40px;
+background:#4A90E2;
+padding:15px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-size:18px;
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#eaf4ff;
+transform:scale(1.05);
+}
+
+
+/* HERO SECTION */
+
+.hero{
+text-align:center;
+padding:100px 20px;
+background:linear-gradient(to right,#4A90E2,#6FB1FF);
+color:white;
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+
+/* MAIN BUTTON */
+
+.main-btn{
+background:#2ECC71;
+color:white;
+border:none;
+padding:15px 35px;
+font-size:18px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.main-btn:hover{
+background:#27AE60;
+transform:scale(1.05);
+}
+
+
+/* INFO CARDS */
+
+.info{
+display:flex;
+justify-content:center;
+gap:30px;
+padding:60px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:30px;
+width:260px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+
+/* DOCTOR CARDS */
+
+.doctor-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+padding:60px;
+}
+
+.doctor-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 6px 15px rgba(0,0,0,0.15);
+text-align:center;
+transition:0.3s;
+border-top:4px solid #2ECC71;
+}
+
+.doctor-card:hover{
+transform:scale(1.05);
+}
+
+
+/* FORM */
+
+form{
+max-width:420px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:18px;
+padding:40px;
+}
+
+input,select{
+padding:12px;
+border-radius:8px;
+border:1px solid #ccc;
+font-size:16px;
+}
+
+input:focus,select:focus{
+outline:none;
+border-color:#4A90E2;
+}
+
+
+/* FORM BUTTON */
+
+button{
+background:#2ECC71;
+border:none;
+padding:14px;
+color:white;
+font-size:18px;
+border-radius:25px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#27AE60;
+}
+
+
+/* POPUP */
+
+#popup{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%) scale(0);
+background:white;
+padding:45px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+text-align:center;
+transition:0.3s;
+}
+
+#popup.show{
+transform:translate(-50%,-50%) scale(1);
+}
+
+#popup h2{
+font-size:32px;
+color:#2ECC71;
+margin-bottom:15px;
+}
+
+#details{
+font-size:18px;
+margin-bottom:20px;
+}
+
+
+/* FOOTER */
+
+footer{
+background:#3A86FF;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+font-size:16px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+gap:10px;
+}
+
+.hero h2{
+font-size:32px;
+}
+
+.info{
+padding:30px;
+}
+
+}
